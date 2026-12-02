@@ -33,7 +33,7 @@ Three named theorems, all inside the axiom allowlist. Each one depends on exactl
 
 - `peres_mermin_parity` in [lean/QuantumFoundations.lean](lean/QuantumFoundations.lean): the product of the six line products equals the product of the nine squares, and so equals 1.
 - `peres_mermin_no_assignment` in [lean/QuantumFoundations.lean](lean/QuantumFoundations.lean): the main result at recorded value level: a recorded value set with the nine square facts and the six Peres-Mermin line facts gives False, because the line product is both 1 and -1.
-- `all_plus_assignment_exists` in [lean/QuantumFoundations.lean](lean/QuantumFoundations.lean): with all six line signs plus 1, an assignment exists: the all ones assignment has each square 1 and meets the six line facts. The sign pattern is the whole obstruction.
+- `all_plus_assignment_exists` in [lean/QuantumFoundations.lean](lean/QuantumFoundations.lean): with all six line signs plus 1, an assignment exists: the all ones assignment has each square 1 and meets the six line facts. No other sign pattern is checked in this file.
 
 Two statements sit in the same file, stated and not proved:
 
@@ -75,12 +75,12 @@ Every file must pass with exit 0. Every file must have no sorry. Every file may 
 
 - Every item needs Lean exit 0, no sorry, and only three axioms: propext, Classical.choice, and Quot.sound.
 - A definition with no theorem is a definition. We label a theorem about algebra as algebra.
-- We claim no proof unless Lean checks it. Each gap file lists every hypothesis with no Lean proof. For each one, it names the paper and theorem that prove it in mathematics. If no paper proves it, the file says `open`.
+- We claim no proof unless Lean checks it. Each gap file lists every hypothesis with no Lean proof. Each line names a paper and the result or construction it covers. If no paper covers it, the file says `open`.
 - AI tools draft the Lean code. Lean checks every claim. An independent judge pass checks each claim against the files. A human approves each push.
 
 ## Prior work
 
-Physlib holds zero files for contextuality, Kochen, Specker, pilot wave, ontological models, and noncontextual models. Mathlib holds no Kochen-Specker file and no Gleason 1957 file. Its Gleason hits are a Haar measure citation and topology files on projective spaces. Its one hidden variable hit is header prose in the algebraic CHSH file. This project is the first Lean proof of the Peres-Mermin parity argument at recorded value level in either library, and the first Lean statement of the recorded schema forms of the Kochen-Specker and Gleason classes. The audit is in the expansion run workspace, file evidence/audit-v5.txt.
+Physlib holds zero files for contextuality, Kochen, Specker, pilot wave, ontological models, and noncontextual models. Mathlib holds no Kochen-Specker file and no Gleason 1957 file. Its Gleason hits are a Haar measure citation and topology files on projective spaces. Its one hidden variable hit is header prose in the algebraic CHSH file. No Physlib or Mathlib file in the audit holds a proof of the Peres-Mermin parity argument at recorded value level. This project supplies that proof. It also states the recorded schema forms of the Kochen-Specker and Gleason classes, which no file in the audit states. The audit is in the expansion run workspace, file evidence/audit-v5.txt.
 
 ## Citing the project
 

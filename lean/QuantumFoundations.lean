@@ -20,9 +20,10 @@ line products is the product of the nine squares, which is
 1. The product of the six right hand sides is -1. The two
 products are the same number, so 1 = -1, which is false over
 the reals. No assignment of recorded values meets the six
-line facts. A companion result shows the sign pattern is the
-whole obstruction: with all six signs plus 1, the all ones
-assignment meets the six line facts.
+line facts. A companion result covers the all plus pattern:
+with all six signs plus 1, the all ones assignment meets
+the six line facts. No other sign pattern is checked in
+this file.
 
 The operator content of the Peres-Mermin square is not built
 here. Which two qubit Pauli observables sit in the square,
@@ -41,16 +42,21 @@ observable, and no density operator is built here. That layer
 is the GAP step.
 
 Neither Physlib nor Mathlib holds a quantum foundations file
-in this field. The Gleason hits in Mathlib are topology and
-Haar measure files for other authors and other results. The
+in this field. The Gleason hits in Mathlib are not the
+Gleason theorem of 1957. One hit cites Jonathan Gleason on
+Haar measure, a different author. Two hits concern Andrew
+Gleason, the author of the 1957 theorem, on projective
+topological spaces, a different result. The
 one hidden variable hit in Mathlib is header prose in the
 algebraic CHSH file. The audit is in the expansion run
 workspace, file evidence/audit-v5.txt.
 
 The OpenRSI problem class this library records: quantum
-foundations and interpretation, 11 Commons problems, with
-the collapse model, macroscopic superposition, pilot wave,
-and psi-ontic model classes named in the audit notes. This
+foundations and interpretation, 11 Commons problems in the
+OpenRSI Commons data. The collapse model, macroscopic
+superposition, pilot wave, and psi-ontic model classes are
+named in that Commons data and in the audit notes in the
+gap file MISSING-LIBRARIES.md. This
 file covers the Peres-Mermin parity part at the level above,
 and states the Kochen-Specker and Gleason classes. GAP.md
 names each gap.
@@ -179,13 +185,14 @@ theorem peres_mermin_no_assignment (v : PeresMerminValues) :
   rw [h2] at h1
   norm_num at h1
 
-/-- The sign pattern is the whole obstruction: with all six
+/-- The all plus pattern has an assignment: with all six
 line signs plus 1, a recorded assignment exists. The all
 ones assignment has each square 1 and meets the six line
 facts when the last column sign is +1 in place of -1. So
 the product argument gives no contradiction for the all
 plus sign pattern, and the single minus sign in the
-Peres-Mermin pattern is what forces the contradiction. -/
+Peres-Mermin pattern is what forces the contradiction.
+No other sign pattern is checked in this file. -/
 theorem all_plus_assignment_exists :
     ∃ a b c d e f g h i : ℝ,
       a ^ 2 = 1 ∧ b ^ 2 = 1 ∧ c ^ 2 = 1 ∧ d ^ 2 = 1
